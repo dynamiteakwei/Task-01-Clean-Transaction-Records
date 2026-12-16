@@ -1,0 +1,6 @@
+﻿Original record count,525 records,525 records,PASS
+Exact duplicate copies,25 duplicate copies,25 duplicate copies,PASS
+Records with missing dates,10 records,10 records,PASS
+Records with missing prices,8 records,8 records,PASS
+Final clean records,483 records,483 records,PASS
+Rejected records,17 records,17 records,PASS

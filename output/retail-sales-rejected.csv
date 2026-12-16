@@ -1,0 +1,17 @@
+﻿ORD-0001,NULL,West,Accessories,6,250,180.380004882813,0,Missing/invalid date
+ORD-0002,2026-04-19,North,Electronics,6,NULL,56.0900001525879,0,Missing price
+ORD-0018,NULL,West,Home,6,80,53.2400016784668,0,Missing/invalid date
+ORD-0023,2026-04-10,North,Accessories,5,NULL,41.2200012207031,0,Missing price
+ORD-0035,NULL,West,Home,5,900,558.070007324219,0,Missing/invalid date
+ORD-0044,2026-03-06,East,Office,1,NULL,485.390014648438,0,Missing price
+ORD-0052,NULL,East,Electronics,8,250,151.360000610352,1,Missing/invalid date
+ORD-0065,2026-05-12,West,Home,8,NULL,76.1600036621094,0,Missing price
+ORD-0069,NULL,West,Office,5,80,61.0499992370605,0,Missing/invalid date
+ORD-0086,NULL,East,Accessories,2,NULL,95.370002746582,0,Missing date and missing price
+ORD-0103,NULL,North,Accessories,1,80,40.0800018310547,0,Missing/invalid date
+ORD-0107,2026-05-22,South,Electronics,8,NULL,61.2599983215332,0,Missing price
+ORD-0120,NULL,South,Office,5,900,668.429992675781,0,Missing/invalid date
+ORD-0128,2026-05-03,West,Home,1,NULL,38.439998626709,0,Missing price
+ORD-0137,NULL,South,Electronics,2,250,129.289993286133,0,Missing/invalid date
+ORD-0149,2026-02-20,South,Home,7,NULL,192.649993896484,0,Missing price
+ORD-0154,NULL,South,Home,6,900,409.429992675781,0,Missing/invalid date

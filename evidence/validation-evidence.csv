@@ -1,0 +1,4 @@
+﻿Duplicate removal,25 duplicate copies removed,25 copies removed,Compared original and deduplicated record counts.,PASS
+Missing date check,No missing dates in clean table,0 missing dates,Checked RetailSales_Clean for NULL dates.,PASS
+Missing price check,No missing prices in clean table,0 missing prices,Checked RetailSales_Clean for NULL unit prices.,PASS
+Record reconciliation,525 original records accounted for,525 records accounted for,Clean records + rejected records + duplicate copies.,PASS
