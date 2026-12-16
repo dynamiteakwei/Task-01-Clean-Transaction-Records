@@ -1,3 +1,7 @@
+<img width="1895" height="977" alt="01_duplicate_identifcation" src="https://github.com/user-attachments/assets/b9e1ef93-679b-4688-a77e-6f51030321d4" />
+<img width="1892" height="977" alt="04_final validation" src="https://github.com/user-attachments/assets/23bcefdd-6a11-4d81-8001-a1b3aaf6ae87" />
+<img width="1897" height="962" alt="03_final_clean_records" src="https://github.com/user-attachments/assets/4e6418e9-72d2-4aca-9e25-1fbcb247883d" />
+<img width="1891" height="987" alt="02-missing-values-analysis" src="https://github.com/user-attachments/assets/fd03c696-f0fa-4a6b-8835-8723ba0a81c3" />
  Task 01: Clean Transaction Records
 
  Project Overview
